@@ -1,15 +1,20 @@
 # AGENTS.md
 
-This repository is a **wellmanifest standard pointer** for commercial offer adoption.
+<!-- wellmanifest:source-links:v1 -->
+## Managed standard sources
 
-HOME vs ADOPT: `HOME wellmanifest`, `shape domain_pack`. It does **not** store
-product catalogs. Product commercial sheets HOME in `subactor/offer` (or another
-product-owned offer pack under `subactor`). Runtimes **ADOPT** those catalogs
-and pin bindings; they must not invent a second public price sheet here or in
-portal tickets.
+- Repository: `wellmanifest/offer`
+- Local adoption manifest: [.governance/manifest.json](.governance/manifest.json)
+- Host contract: [.governance/agent-hosts.json](.governance/agent-hosts.json)
 
-Closed vocabulary: `HOME` wellmanifest|subactor|semcod;
-`SHAPE` domain_pack|runtime_service|both; `ADOPT` wellmanifest/<pack> or
-subactor/<pack>.
+<!-- end wellmanifest:source-links:v1 -->
 
-Do not recreate `catalogs/` or `bindings/` in this repository.
+This repository follows the `wellmanifest/new-project` policy-as-code standard.
+Fail-closed. Do not write code until this contract is followed.
+
+1. Read `AGENTS.md` and `.governance/manifest.json`.
+2. Allocate tickets only through `./project/new-ticket.sh`. Never commit on `main` or a dirty primary checkout.
+3. Work in a canonical worktree v5 (`.worktrees/ticket-NNN--slug`).
+4. Stay inside that ticket's `intent.json` `allowedPaths`.
+5. Put every final result in the owning repository through its ticket: reports and analyses under `docs/` per `wellmanifest/docs`, error runbooks under `errors/` per `wellmanifest/logs`, and runtime leases under `.subactor/leases/`. Never leave outputs or state only in `~/.local/state`, `/tmp`, or scratchpads.
+6. Run `./project/governance-check.sh` before claiming done.

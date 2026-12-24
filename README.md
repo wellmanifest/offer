@@ -22,6 +22,7 @@ When a runtime or portal publishes commercial sheets:
 6. Feature tickets MUST NOT rewrite pinned commercial facades with empty `conflictsWith`. Use an integration ticket after the offer catalog bump.
 7. `wellmanifest/policy-dsl` may ADOPT plan ids for promo rules; it must not become a second price SSOT.
 8. Public plan **names** follow `subactor/brand` vocabulary; amounts and entitlements stay in the offer pack.
+9. An acceptance binds one `(offer_id, version, digest)`. A new revision needs a new acceptance; see [Acceptance of a revision](docs/STANDARD.md#acceptance-of-a-revision).
 
 ## Placement
 

@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "id": "example-offer",
+  "version": 2,
+  "plans": [
+    {
+      "plan_id": "example-plan",
+      "amount_monthly_minor": 1200,
+      "currency": "PLN"
+    }
+  ]
+}

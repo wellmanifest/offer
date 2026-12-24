@@ -1,0 +1,6 @@
+{
+  "schema": "wellmanifest.offer/acceptance/v1",
+  "offer_id": "example-offer",
+  "version": 1,
+  "digest": "sha256:e9027c01c3ccc425f7063db45d35b2a780167d113abb14e1ea898f2e3322e8e0"
+}
